@@ -1,14 +1,10 @@
-# main links
 main:
-  - title: "About"
-    url: https://jhklee.github.io/about/
-  - title: "Research"
-    url: https://jhklee.github.io/research/
-  - title: "Resources"
-    url: https://jhklee.github.io/resources/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: Resources
+    url: /resources/
+
+# Both the navigation and the homepage use this link.
+cv: "https://www.dropbox.com/scl/fi/559ollpwv3ju8t7cwhn7z/Jonghyuk_CV_20260331.pdf?rlkey=sdp67oo707dkhs7bvvl6brkop&st=jyczabdi&dl=0"

@@ -1,0 +1,41 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url != '/' %}{{ page.title | escape }} · {% endif %}{{ site.author.name | escape }} | Finance · {{ site.author.university | escape }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/images/jkl-icon.png' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)" href="{{ '/assets/images/jkl-icon-dark.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>{{ site.author.name | escape }}</h1>
+      <img src="{{ site.author.avatar | relative_url }}" width="3589" height="4103" alt="{{ site.author.name | escape }}">
+      <div>
+        <p><strong>{{ site.author.bio | escape }}</strong><br>{{ site.author.school | escape }}<br>{{ site.author.university | escape }}</p>
+        {% for link in site.author.links %}
+          {% if link.url %}
+            <a href="{{ link.url | escape }}">{% if link.label == 'Email' %}{{ link.url | remove: 'mailto:' | escape }}{% else %}{{ link.label | escape }}{% endif %}</a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </header>
+    <main>
+      <nav aria-label="Main">
+        {% for item in site.data.navigation.main %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+        {% endfor %}
+        <a href="{{ site.data.navigation.cv | escape }}" target="_blank" rel="noopener">CV</a>
+      </nav>
+      {{ content }}
+    </main>
+  </div>
+  {% include analytics.html %}
+</body>
+</html>
