@@ -7,7 +7,7 @@ body {
   font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
 .wrapper {
-  max-width: 935px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: clamp(46px, 8vh, 92px) 36px;
   display: grid;
