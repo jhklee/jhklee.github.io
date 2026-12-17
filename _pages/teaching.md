@@ -6,7 +6,11 @@ permalink: /teaching/
 
 ## Teaching
 
-I’ve served as a teaching assistant for the following courses.
+I’ve served as an Instructor and teaching assistant for the following courses.
+
+### Instructor
+
+- **Personal Financial Literacy**, Spring 2027
 
 ### MBA
 
@@ -15,10 +19,7 @@ I’ve served as a teaching assistant for the following courses.
 
 ### Undergraduate
 
-- **Problems in Corporate Finance** with Jordan Nickerson, Winter 2026, Winter 2027
-- **Entrepreneurial Finance** with Charles DiBona, Fall 2025
+- **Mergers and Acquisitions** with Doron Levit, Winter 2025
+- **Problems in Corporate Finance** with Jordan Nickerson, Winter 2026 & 2027
 - **Investments** with Yang Song, Fall 2025
 - **Banking and the Financial System** with Xu Lu, Spring 2025
-- **Business Finance** with Ye Li, Spring 2025
-- **Business Finance** with Mark Westerfield, Winter 2025
-- **Mergers and Acquisitions** with Doron Levit, Winter 2025
