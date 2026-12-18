@@ -4,11 +4,26 @@ title: Research
 permalink: /research/
 ---
 
-## Pre-doctoral research
+<div class="research" markdown="1">
 
-### IPO underwriter’s conflict of interest: When IPO underwriter has stake of the issuer
+## Research Interests
 
-<details>
-  <summary>Abstract</summary>
-  <p>This study investigates whether IPO overpricing occurs when the underwriter holds shares in the issuing company prior to the offering. The rise of private capital highlights the need to examine private equity and venture capital more closely. Gompers and Lerner (1999) found no evidence of overpricing in IPOs underwritten by investment banks with equity in the firm via a venture capital subsidiary, arguing against regulating such investments. However, they did not account for the IPO lock-up period. This paper considers the 180-day lock-up period and examines how long-term returns change before and after this threshold. The study finds that IPOs with underwriter venture stakes are overpriced and underperform compared to those without such stakes.</p>
-</details>
+Corporate finance, Banking, and Financial Intermediation
+
+## Research in Progress
+
+### Can Dual holders mitigate Leverage Ratchet Effects? *Second-year paper*
+
+Empirically test whether dual holders from mutual fund mergers mitigate leverage ratchet effects.
+
+## Archived Research Papers
+
+### Venture Capital Moral Hazard *First-year paper*
+
+General partners overinvest more often in venture capital deals than in private equity deals. A model links this gap to differences in deal payoffs and success probabilities.
+
+### IPO Underwriter’s Conflict of Interest *Master’s research paper*
+
+IPOs are overpriced by an estimated 3% when the underwriter holds a pre-IPO stake in the issuer. The analysis compares returns on affiliated and unaffiliated IPOs before and after the 180-day lockup expires.
+
+</div>
