@@ -52,37 +52,10 @@ details p { margin-top: .8em; font-size: 15px; }
 ul { list-style: none; padding: 0; margin: .4em 0 1.2em; }
 li { margin-bottom: .55em; }
 
-/* Research sections and paper labels follow the CV. */
-.research h2 {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 12px;
-}
-.research h2::after {
-  content: "";
-  flex: 1;
-  border-top: 1px solid #cdd3d8;
-}
+.research h2 { font-size: 18px; margin-bottom: 12px; }
 .research h2:not(:first-child) { margin-top: 32px; }
-.research h3 {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 4px 16px;
-  margin-top: 0;
-  text-wrap: balance;
-}
-.research h3 em {
-  color: #545e67;
-  font-size: 15px;
-  font-weight: 400;
-}
+.research h3 { margin-top: 0; text-wrap: balance; }
 .research p { text-wrap: pretty; }
-@media (max-width: 930px) {
-  .research h3 em { flex-basis: 100%; }
-}
 
 /* On narrow screens put the profile above the navigation. */
 @media (max-width: 740px) {
